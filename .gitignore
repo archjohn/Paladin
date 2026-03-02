@@ -1,7 +1,27 @@
-.idea/.gitignore
-.idea/misc.xml
-.idea/modules.xml
-.idea/Paladin.iml
-.idea/vcs.xml
-.idea/inspectionProfiles/profiles_settings.xml
-.idea/inspectionProfiles/Project_Default.xml
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Distribution / build
+dist/
+build/
+*.egg-info/

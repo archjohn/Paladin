@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 
-DB_PATH = "/home/grim/Desktop/op/TOOL_DB/tools.db"
+DB_PATH = "/home/john/Paladin/TOOL_DB/tools.db"
 
 
 def init_tool_database():
